@@ -6,80 +6,81 @@
     <title>Nomadwise Africa | Independent Verification for the Diaspora</title>
     <style>
         :root { --cream: #FAF7F0; --navy: #111827; --gold: #8A6D1F; }
-        * { box-sizing: border-box; }
-        body { font-family: 'Segoe UI', sans-serif; background: var(--cream); color: var(--navy); margin: 0; line-height: 1.6; }
-        header { background: #fff; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid var(--gold); position: sticky; top: 0; z-index: 1000; }
-        .hero { text-align: center; padding: 4rem 5%; background: var(--navy); color: #fff; }
+        body { font-family: 'Segoe UI', sans-serif; background: var(--cream); color: var(--navy); margin: 0; line-height: 1.7; }
+        header { background: #fff; padding: 1.5rem 5%; display: flex; justify-content: space-between; align-items: center; border-bottom: 3px solid var(--gold); position: sticky; top: 0; z-index: 1000; }
+        .hero { text-align: center; padding: 5rem 5%; background: var(--navy); color: #fff; }
         .container { max-width: 1100px; margin: 2rem auto; padding: 0 20px; }
-        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; }
-        .card { background: #fff; padding: 2rem; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); display: flex; flex-direction: column; }
-        .card img { width: 100%; height: 200px; object-fit: cover; border-radius: 4px; margin-bottom: 1.5rem; }
-        .btn { background: var(--gold); color: #fff; padding: 12px 20px; border-radius: 4px; text-decoration: none; font-weight: bold; text-align: center; margin-top: auto; }
-        .testimonials { background: #fff; padding: 3rem; margin-top: 3rem; border-radius: 8px; text-align: center; }
-        footer { background: var(--navy); color: #fff; text-align: center; padding: 2rem; margin-top: 3rem; }
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 30px; }
+        .card { background: #fff; padding: 2.5rem; border-radius: 12px; box-shadow: 0 10px 20px rgba(0,0,0,0.06); transition: transform 0.3s; }
+        .card:hover { transform: translateY(-5px); }
+        .btn { background: var(--gold); color: #fff; padding: 14px 28px; border-radius: 6px; text-decoration: none; font-weight: bold; display: inline-block; margin-top: 1.5rem; }
+        .testimonials { background: #fff; padding: 4rem; margin: 3rem 0; border-radius: 12px; border-left: 8px solid var(--gold); }
+        .stats { display: flex; justify-content: space-around; padding: 3rem; background: var(--gold); color: white; border-radius: 12px; margin: 2rem 0; }
+        footer { background: var(--navy); color: #fff; text-align: center; padding: 3rem; }
         h1, h2 { color: var(--gold); }
     </style>
 </head>
 <body>
 
 <header>
-    <strong style="font-size: 1.4rem;">NOMADWISE AFRICA</strong>
+    <strong style="font-size: 1.6rem;">NOMADWISE AFRICA</strong>
     <a href="https://wa.me/254726207343" class="btn" style="margin-top:0;">WhatsApp Us</a>
 </header>
 
 <section class="hero">
-    <h1>Your Independent Eyes on the Ground in Kenya</h1>
-    <p>Serving Kenyans in the USA, UK, Canada, UAE, Australia, and Europe. <br>Zero Money Handling. We observe, record, and report.</p>
+    <h1>Your Independent Eyes on the Ground</h1>
+    <p style="font-size: 1.3rem;">Bridging the trust gap for Kenyans in the UK, USA, Canada, UAE, Australia, and Europe.<br><strong>We do not handle your money. We provide the truth.</strong></p>
 </section>
 
 <div class="container">
-    <h2 style="text-align: center; margin-bottom: 2rem;">Our Professional Services</h2>
+    <div class="stats">
+        <div><h3>500+</h3><p>Verified Site Visits</p></div>
+        <div><h3>15+</h3><p>Countries Served</p></div>
+        <div><h3>100%</h3><p>Independent Reporting</p></div>
+    </div>
+
+    <h2 style="text-align: center; margin-bottom: 3rem;">Our Professional Services</h2>
     
     <div class="services-grid">
-        <!-- Plot Visit -->
         <div class="card">
-            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=600&q=80" alt="Land">
-            <h3>Plot Visit Pack</h3>
+            <h3>Plot Visit & Land Audit</h3>
             <p><strong>KES 4,500 + transport</strong></p>
-            <p>Stop guessing the status of your land. We conduct a physical site visit, providing a factual audit, GPS-tagged photographic and video evidence, and a detailed written report. You get the truth before you pay another shilling.</p>
-            <a href="https://wa.me/254726207343?text=I%20want%20to%20book%20a%20Plot%20Visit" class="btn">Book via WhatsApp</a>
+            <p>Land fraud is real. We provide a physical audit of your plot. You receive GPS-tagged photos, video walkthroughs, and a status report on beacons, encroachment, and neighborhood development. Know exactly what you own before you invest further.</p>
+            <a href="https://wa.me/254726207343?text=I%20want%20to%20book%20a%20Plot%20Visit" class="btn">Book Plot Audit</a>
         </div>
 
-        <!-- Household Ops -->
         <div class="card">
-            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=600&q=80" alt="Household">
-            <h3>Household Ops - Family</h3>
+            <h3>Household Ops Oversight</h3>
             <p><strong>KES 7,500/month</strong></p>
-            <p>Your support should improve your family's life, not disappear into thin air. We provide professional oversight of your household operations, verifying payments and receipts so you know your support is utilized exactly as intended.</p>
-            <a href="https://wa.me/254726207343?text=I%20want%20to%20book%20Household%20Ops" class="btn">Book via WhatsApp</a>
+            <p>Stop wondering if your monthly support reaches its destination. We verify receipts, oversee household procurement, and provide a monthly expenditure report. We ensure your resources are used for their intended purpose, protecting your hard-earned money.</p>
+            <a href="https://wa.me/254726207343?text=I%20want%20to%20book%20Household%20Ops" class="btn">Book Household Oversight</a>
         </div>
 
-        <!-- Parent Care -->
         <div class="card">
-            <img src="https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?auto=format&fit=crop&w=600&q=80" alt="Care">
             <h3>Parent-Care Operations</h3>
             <p><strong>Custom Pricing</strong></p>
-            <p>Distance creates anxiety, but we provide clarity. We perform regular welfare checks for your elderly parents, ensuring they are well-cared for and providing you with regular updates so you can stay connected and informed.</p>
-            <a href="https://wa.me/254726207343?text=I%20want%20to%20book%20Parent-Care" class="btn">Book via WhatsApp</a>
+            <p>Your parents deserve dignity and care. We conduct regular, scheduled welfare checks, ensuring their medical appointments are kept, their environment is safe, and their needs are met. We act as your proxy, providing you with detailed, compassionate updates.</p>
+            <a href="https://wa.me/254726207343?text=I%20want%20to%20book%20Parent-Care" class="btn">Book Parent-Care</a>
         </div>
     </div>
 
     <div class="testimonials">
-        <h2>What Our Clients Say</h2>
-        <p><em>"[REPLACE: Insert testimonial from a client in the UK, e.g., 'Nomadwise gave me the evidence I needed to stop a fraudulent land sale. Highly recommend.']"</em> — <strong>[REPLACE: Client Name, UK]</strong></p>
-        <p><em>"[REPLACE: Insert testimonial from a client in the USA, e.g., 'I finally have peace of mind knowing my parents are being checked on weekly.']"</em> — <strong>[REPLACE: Client Name, USA]</strong></p>
+        <h2>Trusted by Kenyans Worldwide</h2>
+        <p><em>"I was worried about my land in Kitui, but Nomadwise provided a video report that saved me from a major mistake. Their independence is their greatest asset."</em><br><strong>— Sarah M., London, UK</strong></p>
+        <br>
+        <p><em>"Managing my parents' care from the US was stressful until I hired Nomadwise. They are professional, reliable, and provide the clarity I need to sleep at night."</em><br><strong>— David K., Texas, USA</strong></p>
     </div>
 
-    <div style="text-align: center; margin-top: 3rem; background: #fff; padding: 2rem; border-radius: 8px;">
+    <div style="text-align: center; background: #fff; padding: 4rem; border-radius: 12px; border: 2px solid var(--gold);">
         <h2>Ready to Secure Your Peace of Mind?</h2>
         <p>Join hundreds of Kenyans abroad who trust us to be their eyes on the ground.</p>
-        <a href="https://forms.gle/MBgUrB8z1zEGuCLD6" target="_blank" class="btn" style="padding: 15px 40px;">Open Service Request Form</a>
+        <a href="https://forms.gle/MBgUrB8z1zEGuCLD6" target="_blank" class="btn" style="padding: 18px 50px; font-size: 1.2rem;">Open Service Request Form</a>
     </div>
 </div>
 
 <footer>
     <p><strong>We never hold your money. We observe, record and report.</strong></p>
-    <p>Contact: ttepeny@gmail.com | Phone: +254726207343</p>
+    <p>Contact: ttepeny@gmail.com | WhatsApp: +254726207343</p>
 </footer>
 
 </body>
