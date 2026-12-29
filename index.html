@@ -3,79 +3,77 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Nomadwise Africa provides independent, GPS-tagged verification for land, household oversight, and parent-care in Kenya. Zero money handling, 100% transparency for the diaspora.">
-    <title>Nomadwise Africa | Independent Eyes on the Ground in Kenya</title>
+    <title>Nomadwise Africa | Independent Eyes on the Ground</title>
     <style>
         :root { --cream: #FAF7F0; --navy: #111827; --gold: #8A6D1F; }
-        body { font-family: 'Helvetica Neue', Arial, sans-serif; background: var(--cream); color: var(--navy); margin: 0; line-height: 1.7; }
-        header { background: #fff; padding: 1.5rem; display: flex; justify-content: space-between; align-items: center; border-bottom: 4px solid var(--gold); }
-        .hero { text-align: center; padding: 5rem 1rem; background: var(--navy); color: #fff; }
-        .container { max-width: 900px; margin: auto; padding: 2rem; }
-        .card { background: #fff; padding: 2.5rem; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.08); margin-bottom: 2rem; }
-        .btn { background: var(--gold); color: #fff; padding: 15px 30px; border-radius: 5px; text-decoration: none; font-weight: bold; display: inline-block; transition: 0.3s; }
-        .btn:hover { background: #6b5517; }
-        h1, h2 { color: var(--gold); text-transform: uppercase; letter-spacing: 1px; }
-        img { width: 100%; height: 300px; object-fit: cover; border-radius: 10px; margin-bottom: 1.5rem; }
-        footer { background: var(--navy); color: #fff; text-align: center; padding: 4rem; }
-        .trust-bar { background: var(--gold); color: white; padding: 1rem; text-align: center; font-weight: bold; }
+        * { box-sizing: border-box; }
+        body { font-family: 'Segoe UI', sans-serif; background: var(--cream); color: var(--navy); margin: 0; line-height: 1.6; }
+        
+        header { background: #fff; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid var(--gold); position: sticky; top: 0; z-index: 1000; }
+        .hero { text-align: center; padding: 4rem 5%; background: var(--navy); color: #fff; }
+        
+        .container { max-width: 1100px; margin: 2rem auto; padding: 0 20px; }
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        
+        .card { background: #fff; padding: 1.5rem; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); display: flex; flex-direction: column; }
+        .card img { width: 100%; height: 180px; object-fit: cover; border-radius: 4px; margin-bottom: 1rem; }
+        
+        .btn { background: var(--gold); color: #fff; padding: 12px 20px; border-radius: 4px; text-decoration: none; font-weight: bold; text-align: center; margin-top: auto; }
+        .btn:hover { opacity: 0.9; }
+        
+        .form-section { background: #fff; padding: 3rem; border-radius: 8px; text-align: center; margin-top: 2rem; border: 1px solid #e5e5e5; }
+        footer { background: var(--navy); color: #fff; text-align: center; padding: 2rem; margin-top: 3rem; }
+        h1, h2 { color: var(--gold); margin-top: 0; }
     </style>
 </head>
 <body>
 
 <header>
-    <strong style="font-size: 1.8rem;">NOMADWISE AFRICA</strong>
-    <a href="https://wa.me/254726207343" class="btn">WhatsApp Us</a>
+    <strong style="font-size: 1.4rem;">NOMADWISE AFRICA</strong>
+    <a href="https://wa.me/254726207343" class="btn" style="margin-top:0;">WhatsApp Us</a>
 </header>
-
-<div class="trust-bar">ZERO MONEY HANDLING | GPS-TAGGED EVIDENCE | INDEPENDENT VERIFICATION</div>
 
 <section class="hero">
     <h1>Your Independent Eyes on the Ground in Kenya</h1>
-    <p style="font-size: 1.2rem;">Living abroad shouldn't mean losing touch with what matters. We provide the truth, not just reports.</p>
-    <a href="#services" class="btn">Explore Our Services</a>
+    <p>Zero Money Handling. We observe, record and report.</p>
 </section>
 
-<div class="container" id="services">
-    <h2>Our Professional Services</h2>
+<div class="container">
+    <h2 style="text-align: center; margin-bottom: 2rem;">Our Professional Services</h2>
+    
+    <div class="services-grid">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=600&q=80" alt="Land">
+            <h3>Plot Visit Pack</h3>
+            <p><strong>KES 4,500 + transport</strong><br>Physical site visit, GPS-tagged photos/video, and a detailed written report.</p>
+            <a href="https://wa.me/254726207343?text=I%20want%20to%20book%20a%20Plot%20Visit" class="btn">Book via WhatsApp</a>
+        </div>
 
-    <!-- Plot Visit -->
-    <div class="card">
-        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=80" alt="Land verification in Kenya">
-        <h3>Plot Visit Pack</h3>
-        <p><strong>Price: KES 4,500 + transport</strong></p>
-        <p>Eliminate land fraud risks. We conduct a physical site visit to your property, providing a comprehensive audit, GPS-tagged photographic and video evidence, and a detailed written report on the current status of your land.</p>
-        <a href="https://wa.me/254726207343?text=I%20want%20to%20book%20a%20Plot%20Visit" class="btn">Book Plot Visit</a>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=600&q=80" alt="Household">
+            <h3>Household Ops - Family</h3>
+            <p><strong>KES 7,500/month</strong><br>Professional oversight of household operations and verification of payments.</p>
+            <a href="https://wa.me/254726207343?text=I%20want%20to%20book%20Household%20Ops" class="btn">Book via WhatsApp</a>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?auto=format&fit=crop&w=600&q=80" alt="Care">
+            <h3>Parent-Care Operations</h3>
+            <p><strong>Custom Pricing</strong><br>Weekly welfare checks and updates on your elderly parents' well-being.</p>
+            <a href="https://wa.me/254726207343?text=I%20want%20to%20book%20Parent-Care" class="btn">Book via WhatsApp</a>
+        </div>
     </div>
 
-    <!-- Household Ops -->
-    <div class="card">
-        <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80" alt="Household oversight">
-        <h3>Household Ops - Family</h3>
-        <p><strong>Price: KES 7,500/month</strong></p>
-        <p>We provide professional oversight for your family's household operations. This includes verifying essential payments and receipts to ensure your support is being utilized exactly as intended. We observe, record, and report.</p>
-        <a href="https://wa.me/254726207343?text=I%20want%20to%20book%20Household%20Ops" class="btn">Book Household Ops</a>
-    </div>
-
-    <!-- Parent Care -->
-    <div class="card">
-        <img src="https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?auto=format&fit=crop&w=1200&q=80" alt="Elderly care">
-        <h3>Parent-Care Operations</h3>
-        <p><strong>Price: Custom Pricing</strong></p>
-        <p>Distance creates anxiety. We perform regular welfare checks for your elderly parents, providing you with consistent updates on their well-being so you can stay connected and informed about their health and comfort.</p>
-        <a href="https://wa.me/254726207343?text=I%20want%20to%20book%20Parent-Care" class="btn">Inquire for Parent Care</a>
-    </div>
-
-    <!-- Lead Form Card -->
-    <div class="card" style="background: var(--navy); color: #fff;">
-        <h2 style="color: var(--gold);">Request a Consultation</h2>
-        <p>Ready to secure your peace of mind? Fill out our intake form below, and we will get back to you within 24 hours.</p>
-        <a href="YOUR_GOOGLE_FORM_LINK_HERE" class="btn">Open Service Request Form</a>
+    <div class="form-section">
+        <h2>Request a Consultation</h2>
+        <p>Ready to secure your peace of mind? Fill out our intake form to get started.</p>
+        <a href="https://forms.gle/MBgUrB8z1zEGuCLD6" target="_blank" class="btn" style="padding: 15px 40px;">Open Service Request Form</a>
     </div>
 </div>
 
 <footer>
-    <p style="font-size: 1.5rem;"><strong>We never hold your money. We observe, record and report.</strong></p>
-    <p>Contact: ttepeny@gmail.com | Phone/WhatsApp: +254726207343</p>
+    <p><strong>We never hold your money. We observe, record and report.</strong></p>
+    <p>Contact: ttepeny@gmail.com | Phone: +254726207343</p>
 </footer>
 
 </body>
