@@ -12,73 +12,96 @@
     <!-- Navigation -->
     <nav class="max-w-6xl mx-auto px-6 py-8 flex justify-between items-center">
         <h1 class="text-2xl font-bold tracking-tighter">NOMADWISE</h1>
-        <a href="#contact" class="text-sm font-semibold border-b-2 border-slate-900 hover:text-slate-600">Contact Us</a>
+        <a href="mailto:ttepeny@gmail.com" class="text-sm font-semibold border-b-2 border-slate-900 hover:text-slate-600">Contact Us</a>
     </nav>
 
     <!-- Hero -->
     <header class="max-w-4xl mx-auto px-6 py-16 text-center">
+        <img src="https://images.unsplash.com/photo-1523805009345-7448845a9e53?auto=format&fit=crop&w=1200&q=80" alt="Kenya landscape" class="w-full h-64 object-cover rounded-2xl mb-10 shadow-xl">
         <h2 class="text-5xl md:text-6xl font-extrabold tracking-tight mb-6">Independent eyes on the ground in Kenya.</h2>
-        <p class="text-xl text-slate-600 mb-10 leading-relaxed">We provide factual verification for your assets and family. We don't hold your money—we hold the truth, providing objective evidence for informed decisions.</p>
+        <p class="text-xl text-slate-600 mb-10 leading-relaxed">We don't hold your money—we hold the truth. Get objective evidence for informed decisions from abroad.</p>
         <div class="flex gap-4 justify-center">
             <a href="#services" class="bg-slate-900 text-white px-8 py-4 rounded-lg font-bold">View Services</a>
-            <a href="https://docs.google.com/forms/d/e/1FAIpQLSdv6byG-RTxL_Lr8OUA6PXF10RuEJOKk8Zls8_OQR7UP0o3qQ/viewform" class="bg-slate-100 px-8 py-4 rounded-lg font-bold hover:bg-slate-200">Get Started</a>
+            <a href="https://wa.me/254726207343" class="bg-slate-100 px-8 py-4 rounded-lg font-bold hover:bg-slate-200">WhatsApp Us</a>
         </div>
     </header>
 
-    <!-- Trust Banner -->
-    <section class="bg-slate-50 py-12 border-y border-slate-200">
-        <div class="max-w-4xl mx-auto px-6 text-center">
-            <p class="text-3xl font-bold">Trusted by 200+ clients across the UAE, USA, UK, Australia, and beyond.</p>
-        </div>
-    </section>
-
-    <!-- How It Works -->
-    <section class="max-w-6xl mx-auto px-6 py-20">
-        <h3 class="text-sm font-bold uppercase tracking-widest text-slate-400 mb-12 text-center">The Process</h3>
-        <div class="grid md:grid-cols-3 gap-12">
-            <div><div class="mb-4 text-slate-900"><i data-lucide="send"></i></div><h4 class="text-xl font-bold mb-2">1. Request</h4><p class="text-slate-600">Submit your task via our inquiry form. Define the scope and specific evidence required.</p></div>
-            <div><div class="mb-4 text-slate-900"><i data-lucide="search"></i></div><h4 class="text-xl font-bold mb-2">2. Verification</h4><p class="text-slate-600">Our team conducts the site visit, audit, or check with total independence.</p></div>
-            <div><div class="mb-4 text-slate-900"><i data-lucide="file-text"></i></div><h4 class="text-xl font-bold mb-2">3. Report</h4><p class="text-slate-600">Receive a comprehensive, GPS-tagged, and dated report delivered to your inbox.</p></div>
-        </div>
-    </section>
-
     <!-- Services -->
     <section id="services" class="max-w-6xl mx-auto px-6 py-20">
-        <h3 class="text-sm font-bold uppercase tracking-widest text-slate-400 mb-12 text-center">Our Services</h3>
+        <h3 class="text-sm font-bold uppercase tracking-widest text-slate-400 mb-12 text-center">Our Professional Services</h3>
         <div class="grid md:grid-cols-2 gap-8">
+            
             <!-- Plot Visit -->
-            <div class="p-8 border border-slate-200 rounded-2xl hover:shadow-lg transition">
-                <i data-lucide="map" class="mb-6 text-slate-900"></i>
-                <h4 class="text-2xl font-bold mb-2">Plot Visit Pack</h4>
-                <p class="text-slate-600 mb-4">Boundary verification, beacon checks, and high-res photographic evidence of your land status.</p>
-                <a href="#" class="text-sm font-bold underline">Learn More</a>
+            <div class="p-8 border border-slate-200 rounded-2xl shadow-sm">
+                <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=600&q=80" class="w-full h-40 object-cover rounded-lg mb-6">
+                <h4 class="text-2xl font-bold mb-1">Plot Visit Pack</h4>
+                <p class="text-lg font-bold text-slate-900 mb-4">KES 4,500 + transport</p>
+                <button onclick="toggleDetails('plot-details')" class="text-sm font-bold underline">Learn More</button>
+                <div id="plot-details" class="hidden mt-6 pt-6 border-t border-slate-100 text-slate-700 space-y-4">
+                    <p><strong>ROI:</strong> Prevent land grabbing and costly legal disputes. A small verification fee protects a multi-million shilling asset.</p>
+                    <p><strong>Value:</strong> We provide a GPS-tagged, date-stamped audit. You see exactly what is happening on your land, saving you from expensive, unnecessary trips.</p>
+                </div>
             </div>
+
             <!-- Household -->
-            <div class="p-8 border border-slate-200 rounded-2xl hover:shadow-lg transition">
-                <i data-lucide="receipt" class="mb-6 text-slate-900"></i>
-                <h4 class="text-2xl font-bold mb-2">Household Ops</h4>
-                <p class="text-slate-600 mb-4">Verified payment management, receipt digitization, and monthly financial reporting.</p>
-                <a href="#" class="text-sm font-bold underline">Learn More</a>
+            <div class="p-8 border border-slate-200 rounded-2xl shadow-sm">
+                <img src="https://images.unsplash.com/photo-1554224155-6726b3e8583b?auto=format&fit=crop&w=600&q=80" class="w-full h-40 object-cover rounded-lg mb-6">
+                <h4 class="text-2xl font-bold mb-1">Household Ops</h4>
+                <p class="text-lg font-bold text-slate-900 mb-4">KES 3,500 - 7,500/month</p>
+                <button onclick="toggleDetails('house-details')" class="text-sm font-bold underline">Learn More</button>
+                <div id="house-details" class="hidden mt-6 pt-6 border-t border-slate-100 text-slate-700 space-y-4">
+                    <p><strong>ROI:</strong> Eliminate "leakage" in your monthly remittances. Ensure every shilling is accounted for.</p>
+                    <p><strong>Value:</strong> We act as your financial controller in Kenya, providing professional receipts and reports that guarantee your support is used as intended.</p>
+                </div>
             </div>
+
             <!-- Concierge -->
-            <div class="p-8 border border-slate-200 rounded-2xl hover:shadow-lg transition">
-                <i data-lucide="briefcase" class="mb-6 text-slate-900"></i>
-                <h4 class="text-2xl font-bold mb-2">Returnee Concierge</h4>
-                <p class="text-slate-600 mb-4">Full-service transition support including logistics, utility setup, and local documentation.</p>
-                <a href="#" class="text-sm font-bold underline">Learn More</a>
+            <div class="p-8 border border-slate-200 rounded-2xl shadow-sm">
+                <img src="https://images.unsplash.com/photo-1577412647305-991150c7d163?auto=format&fit=crop&w=600&q=80" class="w-full h-40 object-cover rounded-lg mb-6">
+                <h4 class="text-2xl font-bold mb-1">Returnee Concierge</h4>
+                <p class="text-lg font-bold text-slate-900 mb-4">Custom Pricing</p>
+                <button onclick="toggleDetails('concierge-details')" class="text-sm font-bold underline">Learn More</button>
+                <div id="concierge-details" class="hidden mt-6 pt-6 border-t border-slate-100 text-slate-700 space-y-4">
+                    <p><strong>ROI:</strong> Avoid "foreigner pricing" and logistical chaos. We handle the setup so you hit the ground running.</p>
+                    <p><strong>Value:</strong> A stress-free transition. We coordinate utilities, housing, and documentation, ensuring your return is as efficient as your life abroad.</p>
+                </div>
             </div>
+
             <!-- Parent Care -->
-            <div class="p-8 border border-slate-200 rounded-2xl hover:shadow-lg transition">
-                <i data-lucide="heart" class="mb-6 text-slate-900"></i>
-                <h4 class="text-2xl font-bold mb-2">Parent-Care Ops</h4>
-                <p class="text-slate-600 mb-4">Weekly welfare checks and consistent, reliable updates on your parents' health and comfort.</p>
-                <a href="#" class="text-sm font-bold underline">Learn More</a>
+            <div class="p-8 border border-slate-200 rounded-2xl shadow-sm">
+                <img src="https://images.unsplash.com/photo-1581579438707-fd881d5778b9?auto=format&fit=crop&w=600&q=80" class="w-full h-40 object-cover rounded-lg mb-6">
+                <h4 class="text-2xl font-bold mb-1">Parent-Care Ops</h4>
+                <p class="text-lg font-bold text-slate-900 mb-4">Custom Pricing</p>
+                <button onclick="toggleDetails('parent-details')" class="text-sm font-bold underline">Learn More</button>
+                <div id="parent-details" class="hidden mt-6 pt-6 border-t border-slate-100 text-slate-700 space-y-4">
+                    <p><strong>ROI:</strong> Avoid the high costs of emergency medical crises caused by lack of early observation.</p>
+                    <p><strong>Value:</strong> True peace of mind. We are the bridge between you and your parents, ensuring they are healthy, happy, and well-cared for.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Stories -->
+    <section class="bg-slate-50 py-20">
+        <div class="max-w-4xl mx-auto px-6">
+            <h3 class="text-sm font-bold uppercase tracking-widest text-slate-400 mb-12 text-center">Client Stories</h3>
+            <div class="space-y-8">
+                <blockquote class="text-xl italic text-slate-700 border-l-4 border-slate-900 pl-6">
+                    "Nomadwise gave me the evidence I needed to stop a boundary dispute on my land in Kitengela. I finally sleep well knowing my investment is safe." — <span class="not-italic font-bold text-slate-900">Diaspora Client, Dubai</span>
+                </blockquote>
+                <blockquote class="text-xl italic text-slate-700 border-l-4 border-slate-900 pl-6">
+                    "Having someone verify my parents' weekly needs has been a life-saver. The reports are detailed and honest." — <span class="not-italic font-bold text-slate-900">Diaspora Client, UK</span>
+                </blockquote>
             </div>
         </div>
     </section>
 
     <script>
         lucide.createIcons();
+        function toggleDetails(id) {
+            const el = document.getElementById(id);
+            el.classList.toggle('hidden');
+        }
     </script>
 </body>
 </html>
