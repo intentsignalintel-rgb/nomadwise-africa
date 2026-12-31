@@ -5,73 +5,80 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nomadwise | Independent Diaspora Support</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
 </head>
-<body class="bg-[#F9F7F0] text-[#333333] font-sans">
+<body class="bg-white text-slate-900 font-sans antialiased">
 
-    <!-- Hero Section -->
-    <header class="text-center">
-        <img src="https://images.unsplash.com/photo-1523805009345-7448845a9e53?auto=format&fit=crop&w=1200&q=80" alt="Kenya landscape" class="w-full h-64 object-cover">
-        <div class="px-6 py-10">
-            <h1 class="text-4xl font-bold text-[#BDAA6D]">NOMADWISE</h1>
-            <p class="mt-4 text-xl font-semibold">Your Independent Eyes on the Ground in Kenya.</p>
-            <p class="mt-4 text-md max-w-lg mx-auto leading-relaxed">Living abroad shouldn't mean losing touch with what matters. We provide independent, factual verification for your assets and family. We don't hold your money—we hold the truth.</p>
-            <a href="https://docs.google.com/forms/d/e/1FAIpQLSdv6byG-RTxL_Lr8OUA6PXF10RuEJOKk8Zls8_OQR7UP0o3qQ/viewform" class="mt-8 inline-block bg-[#BDAA6D] text-white px-10 py-3 rounded-full shadow-lg font-bold hover:bg-yellow-700 transition">Get Started Today</a>
+    <!-- Navigation -->
+    <nav class="max-w-6xl mx-auto px-6 py-8 flex justify-between items-center">
+        <h1 class="text-2xl font-bold tracking-tighter">NOMADWISE</h1>
+        <a href="#contact" class="text-sm font-semibold border-b-2 border-slate-900 hover:text-slate-600">Contact Us</a>
+    </nav>
+
+    <!-- Hero -->
+    <header class="max-w-4xl mx-auto px-6 py-16 text-center">
+        <h2 class="text-5xl md:text-6xl font-extrabold tracking-tight mb-6">Independent eyes on the ground in Kenya.</h2>
+        <p class="text-xl text-slate-600 mb-10 leading-relaxed">We provide factual verification for your assets and family. We don't hold your money—we hold the truth, providing objective evidence for informed decisions.</p>
+        <div class="flex gap-4 justify-center">
+            <a href="#services" class="bg-slate-900 text-white px-8 py-4 rounded-lg font-bold">View Services</a>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSdv6byG-RTxL_Lr8OUA6PXF10RuEJOKk8Zls8_OQR7UP0o3qQ/viewform" class="bg-slate-100 px-8 py-4 rounded-lg font-bold hover:bg-slate-200">Get Started</a>
         </div>
     </header>
 
-    <!-- Trust Section -->
-    <section class="py-8 bg-[#BDAA6D] text-white text-center">
-        <h2 class="text-2xl font-bold">Trusted by 200+ Clients Worldwide</h2>
-        <p class="mt-2">Serving Kenyans in Dubai, UAE, USA, Australia, UK, and beyond.</p>
+    <!-- Trust Banner -->
+    <section class="bg-slate-50 py-12 border-y border-slate-200">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <p class="text-3xl font-bold">Trusted by 200+ clients across the UAE, USA, UK, Australia, and beyond.</p>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="max-w-6xl mx-auto px-6 py-20">
+        <h3 class="text-sm font-bold uppercase tracking-widest text-slate-400 mb-12 text-center">The Process</h3>
+        <div class="grid md:grid-cols-3 gap-12">
+            <div><div class="mb-4 text-slate-900"><i data-lucide="send"></i></div><h4 class="text-xl font-bold mb-2">1. Request</h4><p class="text-slate-600">Submit your task via our inquiry form. Define the scope and specific evidence required.</p></div>
+            <div><div class="mb-4 text-slate-900"><i data-lucide="search"></i></div><h4 class="text-xl font-bold mb-2">2. Verification</h4><p class="text-slate-600">Our team conducts the site visit, audit, or check with total independence.</p></div>
+            <div><div class="mb-4 text-slate-900"><i data-lucide="file-text"></i></div><h4 class="text-xl font-bold mb-2">3. Report</h4><p class="text-slate-600">Receive a comprehensive, GPS-tagged, and dated report delivered to your inbox.</p></div>
+        </div>
     </section>
 
     <!-- Services -->
-    <section class="py-12 bg-white px-6">
-        <div class="max-w-5xl mx-auto">
-            <h2 class="text-3xl font-bold mb-10 text-center">Our Professional Services</h2>
-            <div class="grid md:grid-cols-2 gap-8">
-                
-                <!-- Plot Visit -->
-                <div class="bg-[#F9F7F0] p-6 rounded-2xl flex flex-col">
-                    <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=600&q=80" alt="Plot visit" class="rounded-lg mb-4 h-48 w-full object-cover">
-                    <h3 class="font-bold text-[#BDAA6D] text-xl">Plot Visit Pack</h3>
-                    <p class="text-md font-bold text-gray-800">KES 4,500 + transport</p>
-                    <p class="text-sm mt-2 text-gray-600">Physical site visit, beacon check, GPS-tagged photos, and a detailed written report on your property's status.</p>
-                </div>
-
-                <!-- Household Ops -->
-                <div class="bg-[#F9F7F0] p-6 rounded-2xl flex flex-col">
-                    <img src="https://images.unsplash.com/photo-1554224155-6726b3e8583b?auto=format&fit=crop&w=600&q=80" alt="Household operations" class="rounded-lg mb-4 h-48 w-full object-cover">
-                    <h3 class="font-bold text-[#BDAA6D] text-xl">Household Ops – Family</h3>
-                    <p class="text-md font-bold text-gray-800">KES 7,500/month</p>
-                    <p class="text-sm mt-2 text-gray-600">Oversight for household payments. We manage up to eight verified payments, digitize receipts, and provide a monthly report.</p>
-                </div>
-
-                <!-- Returnee Concierge -->
-                <div class="bg-[#F9F7F0] p-6 rounded-2xl flex flex-col">
-                    <img src="https://images.unsplash.com/photo-1577412647305-991150c7d163?auto=format&fit=crop&w=600&q=80" alt="Returnee concierge" class="rounded-lg mb-4 h-48 w-full object-cover">
-                    <h3 class="font-bold text-[#BDAA6D] text-xl">Returnee Concierge</h3>
-                    <p class="text-md font-bold text-gray-800">Custom Pricing</p>
-                    <p class="text-sm mt-2 text-gray-600">Seamless transition service. We handle local logistics, utility setup, and documentation to ensure your return is stress-free.</p>
-                </div>
-
-                <!-- Parent Care -->
-                <div class="bg-[#F9F7F0] p-6 rounded-2xl flex flex-col">
-                    <img src="https://images.unsplash.com/photo-1581579438707-fd881d5778b9?auto=format&fit=crop&w=600&q=80" alt="Parent care" class="rounded-lg mb-4 h-48 w-full object-cover">
-                    <h3 class="font-bold text-[#BDAA6D] text-xl">Parent-Care Operations</h3>
-                    <p class="text-md font-bold text-gray-800">Custom Pricing</p>
-                    <p class="text-sm mt-2 text-gray-600">Weekly welfare checks for your elderly parents. We ensure they are comfortable and provide you with consistent, reliable updates.</p>
-                </div>
-
+    <section id="services" class="max-w-6xl mx-auto px-6 py-20">
+        <h3 class="text-sm font-bold uppercase tracking-widest text-slate-400 mb-12 text-center">Our Services</h3>
+        <div class="grid md:grid-cols-2 gap-8">
+            <!-- Plot Visit -->
+            <div class="p-8 border border-slate-200 rounded-2xl hover:shadow-lg transition">
+                <i data-lucide="map" class="mb-6 text-slate-900"></i>
+                <h4 class="text-2xl font-bold mb-2">Plot Visit Pack</h4>
+                <p class="text-slate-600 mb-4">Boundary verification, beacon checks, and high-res photographic evidence of your land status.</p>
+                <a href="#" class="text-sm font-bold underline">Learn More</a>
+            </div>
+            <!-- Household -->
+            <div class="p-8 border border-slate-200 rounded-2xl hover:shadow-lg transition">
+                <i data-lucide="receipt" class="mb-6 text-slate-900"></i>
+                <h4 class="text-2xl font-bold mb-2">Household Ops</h4>
+                <p class="text-slate-600 mb-4">Verified payment management, receipt digitization, and monthly financial reporting.</p>
+                <a href="#" class="text-sm font-bold underline">Learn More</a>
+            </div>
+            <!-- Concierge -->
+            <div class="p-8 border border-slate-200 rounded-2xl hover:shadow-lg transition">
+                <i data-lucide="briefcase" class="mb-6 text-slate-900"></i>
+                <h4 class="text-2xl font-bold mb-2">Returnee Concierge</h4>
+                <p class="text-slate-600 mb-4">Full-service transition support including logistics, utility setup, and local documentation.</p>
+                <a href="#" class="text-sm font-bold underline">Learn More</a>
+            </div>
+            <!-- Parent Care -->
+            <div class="p-8 border border-slate-200 rounded-2xl hover:shadow-lg transition">
+                <i data-lucide="heart" class="mb-6 text-slate-900"></i>
+                <h4 class="text-2xl font-bold mb-2">Parent-Care Ops</h4>
+                <p class="text-slate-600 mb-4">Weekly welfare checks and consistent, reliable updates on your parents' health and comfort.</p>
+                <a href="#" class="text-sm font-bold underline">Learn More</a>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="py-12 text-center bg-gray-900 text-white px-6">
-        <p class="font-bold text-lg">Nomadwise</p>
-        <p class="text-sm mt-2 opacity-80">Independent Verification | Zero Money Handling</p>
-        <p class="text-sm mt-4">Contact: ttepeny@gmail.com | Phone/WhatsApp: +254726207343</p>
-    </footer>
+    <script>
+        lucide.createIcons();
+    </script>
 </body>
 </html>
